@@ -1,4 +1,4 @@
-# Dynamical Quenching of Star Formation
+# Dynamical Quenching of Star Formation: Part 3
 
 A simple 1D galaxy model investigating whether dynamical suppression of star formation can reproduce the observed quenched ridgeline in the stellar mass–central stellar surface density ($M_\star$–$\Sigma_1$) plane.
 
